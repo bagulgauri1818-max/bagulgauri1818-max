@@ -9,9 +9,10 @@ If it's interesting, I'll try to build it.
 ---
 
 🌱 Currently Exploring: New ideas, new projects, new skills
-💡 Currently Building: Whatever excites me next
-🎯 My Vibe: Create. Explore. Repeat.
 
+💡 Currently Building: Whatever excites me next
+
+🎯 My Vibe: Create. Explore. Repeat.
 ---
 
 🛠️ I like to play with:
