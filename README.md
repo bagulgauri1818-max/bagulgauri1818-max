@@ -1,26 +1,57 @@
+<div align="center">
 
+# Hi, I'm Gauri
 
-Hi, I'm Gauri 👋
+### I Create. I Code. I Learn in Public.
 
 I don't like to stay in one box.
-I love to create — sometimes it's code, sometimes it's a game, sometimes it's something totally new.
-If it's interesting, I'll try to build it.
+Now I am learning **Data Analyst from zero**,
+and writing every lesson in simple words,
+so another beginner can learn with me.
+
+</div>
 
 ---
 
-🌱 Currently Exploring: New ideas, new projects, new skills
+## 📊 Start Here — Data Analyst Folder
 
-💡 Currently Building: Whatever excites me next
+**New here? Visit this first.**
 
-🎯 My Vibe: Create. Explore. Repeat.
+👉 **[Open My Data Analyst Folder](https://github.[STRIPPED 74 bytes])**
+
+Beginner lessons, step by step:
+- **Lesson 1:** What is data? Daily life example
+- **Lesson 2:** Excel basics — coming next
+- **Lesson 3:** Charts and insights — coming next
+- **Lesson 4:** Python for data — coming next
+
 ---
 
-🛠️ I like to play with:
-Python • HTML • CSS • JavaScript • Games • Ideas
+## 🌱 Learn With Gauri
 
-📍 From: Mumbai, India
-🤝 Open to: Learning, collaborating & creating together
+My full beginner path:
+
+**HTML → CSS → JavaScript → Games → 3D Worlds → Data Analyst**
+
+👉 **[Start Learning With Me](https://github.com/bagulgauri1818-max/learn-with-gauri)**
+
+Every lesson has:
+- What I made
+- What I learned
+- What was difficult
 
 ---
 
-✨ "Not stuck in one field. I build what excites me."
+## 🌐 Portfolio
+
+👉 https://bagulgauri1818-max.github.io/portfolio/
+
+---
+
+<div align="center">
+
+*Create. Explore. Repeat.*
+
+**Beginner today. Better tomorrow.**
+
+</div>
