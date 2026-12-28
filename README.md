@@ -1,57 +1,54 @@
-<div align="center">
+# Hi, I'm Gauri 👋
 
-# Hi, I'm Gauri
+### Not stuck in one box. I build what excites me — code, games, ideas & more.
 
-### I Create. I Code. I Learn in Public.
+**Create. Explore. Repeat.**
 
-I don't like to stay in one box.
-Now I am learning **Data Analyst from zero**,
-and writing every lesson in simple words,
-so another beginner can learn with me.
-
-</div>
+I am a beginner learning in public, from zero.
+If you are also starting, you can learn with me.
 
 ---
 
-## 📊 Start Here — Data Analyst Folder
+## 📊 Start Here — My Data Analyst Folder
 
-**New here? Visit this first.**
+**New visitor? Click this first.**
 
-👉 **[Open My Data Analyst Folder](https://github.[STRIPPED 74 bytes])**
+**[▶ Open Data Analyst Beginner Series](https://bagulgauri1818-max.github.io/learn-with-gauri/04-data-analyst-beginner/)**
 
-Beginner lessons, step by step:
-- **Lesson 1:** What is data? Daily life example
-- **Lesson 2:** Excel basics — coming next
-- **Lesson 3:** Charts and insights — coming next
-- **Lesson 4:** Python for data — coming next
+4 lessons live, in simple English:
+- 01 — What Is Data?
+- 02 — Excel Basics, try live
+- 03 — Charts and Insights, try live
+- 04 — Python for Data, click Run and try live
+
+---
+
+## 🌐 My Portfolio
+
+**[Open My Portfolio](https://bagulgauri1818-max.github.io/portfolio/)**
+
+---
+
+## 🎨 Creative + 💻 Technical
+
+**Creative:** Posters, stories, games and small worlds.
+Things people can feel and connect with.
+
+**Technical:** Code, interactive pages and data.
+Building my Data Analyst path step by step, in the open.
 
 ---
 
 ## 🌱 Learn With Gauri
 
-My full beginner path:
+**[Open Learn With Gauri Repo](https://github.com/bagulgauri1818-max/learn-with-gauri)**
 
-**HTML → CSS → JavaScript → Games → 3D Worlds → Data Analyst**
-
-👉 **[Start Learning With Me](https://github.com/bagulgauri1818-max/learn-with-gauri)**
-
-Every lesson has:
-- What I made
-- What I learned
-- What was difficult
+Every folder has: what I made, what I learned, what was difficult.
+Read in order. Try it yourself. Change one thing.
 
 ---
 
-## 🌐 Portfolio
+> If it's interesting, I'll try to build it.
 
-👉 https://bagulgauri1818-max.github.io/portfolio/
-
----
-
-<div align="center">
-
-*Create. Explore. Repeat.*
-
-**Beginner today. Better tomorrow.**
-
-</div>
+*Beginner today, better tomorrow.*
+**codewithgauri**
