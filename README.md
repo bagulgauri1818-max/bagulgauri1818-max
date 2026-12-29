@@ -15,11 +15,12 @@ If you are also starting, you can learn with me.
 
 **[▶ Open Data Analyst Beginner Series](https://bagulgauri1818-max.github.io/learn-with-gauri/04-data-analyst-beginner/)**
 
-4 lessons live, in simple English:
+5 lessons live, in simple English:
 - 01 — What Is Data?
 - 02 — Excel Basics, try live
 - 03 — Charts and Insights, try live
 - 04 — Python for Data, click Run and try live
+- 05 — First Mini Project: My Day in Data ⭐ try live
 
 ---
 
