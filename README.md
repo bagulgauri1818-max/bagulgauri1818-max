@@ -13,20 +13,21 @@ If you are also starting, you can learn with me.
 
 **New visitor? Click this first.**
 
-**[▶ Open Data Analyst Beginner Series](https://bagulgauri1818-max.github.io/learn-with-gauri/04-data-analyst-beginner/)**
+**▶ Open Data Analyst Beginner Series:** <a href="https://bagulgauri1818-max.github.io/learn-with-gauri/04-data-analyst-beginner/">Click Here</a>
 
-5 lessons live, in simple English:
+6 lessons live, in simple English:
 - 01 — What Is Data?
 - 02 — Excel Basics, try live
 - 03 — Charts and Insights, try live
 - 04 — Python for Data, click Run and try live
 - 05 — First Mini Project: My Day in Data ⭐ try live
+- 06 — Cleaning Messy Data, try live
 
 ---
 
 ## 🌐 My Portfolio
 
-**[Open My Portfolio](https://bagulgauri1818-max.github.io/portfolio/)**
+**Open My Portfolio:** <a href="https://bagulgauri1818-max.github.io/portfolio/">Click Here</a>
 
 ---
 
@@ -42,7 +43,7 @@ Building my Data Analyst path step by step, in the open.
 
 ## 🌱 Learn With Gauri
 
-**[Open Learn With Gauri Repo](https://github.com/bagulgauri1818-max/learn-with-gauri)**
+**Open Learn With Gauri Repo:** <a href="https://github.com/bagulgauri1818-max/learn-with-gauri">Click Here</a>
 
 Every folder has: what I made, what I learned, what was difficult.
 Read in order. Try it yourself. Change one thing.
